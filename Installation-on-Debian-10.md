@@ -42,6 +42,10 @@ To check if the installation was successful, check the output of the following c
 MapServer version 7.6.2-inspire OUTPUT=PNG OUTPUT=JPEG OUTPUT=KML SUPPORTS=PROJ SUPPORTS=AGG SUPPORTS=FREETYPE SUPPORTS=CAIRO SUPPORTS=SVG_SYMBOLS SUPPORTS=RSVG SUPPORTS=ICONV SUPPORTS=FRIBIDI SUPPORTS=WMS_SERVER SUPPORTS=WMS_CLIENT SUPPORTS=WFS_SERVER SUPPORTS=WFS_CLIENT SUPPORTS=WCS_SERVER SUPPORTS=SOS_SERVER SUPPORTS=FASTCGI SUPPORTS=THREADS SUPPORTS=GEOS SUPPORTS=POINT_Z_M SUPPORTS=PBF INPUT=JPEG INPUT=POSTGIS INPUT=OGR INPUT=GDAL INPUT=SHAPEFILE
 ```
 
+### Upgrade MapServer with INSPIRE WCS extension to a newer version
+
+To upgrade the installation of MapServer with INSPIRE WCS extensions to a later version, run the `dpkg` command from the previous section with the latest Debian package files (`.deb`) and restart Apache.
+
 ### Install Apache + required modules
 
 ```
