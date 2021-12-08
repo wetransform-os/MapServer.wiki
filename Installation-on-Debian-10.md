@@ -49,7 +49,7 @@ To upgrade the installation of MapServer with INSPIRE WCS extensions to a later 
 ### Install Apache + required modules
 
 ```
-# apt install apache
+# apt install apache2
 ```
 
 ```
