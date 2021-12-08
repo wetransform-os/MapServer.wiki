@@ -50,11 +50,8 @@ To upgrade the installation of MapServer with INSPIRE WCS extensions to a later 
 
 ```
 # apt install apache2
-```
-
-```
 # apt install libapache2-mod-fcgid
-# a2endmod headers status
+# a2enmod headers status
 ```
 
 ### Create Apache configuration for MapServer
